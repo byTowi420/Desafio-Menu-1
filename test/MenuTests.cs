@@ -12,7 +12,7 @@ namespace Ucu.Poo.Restaurant.Tests
             Dish dish = new Dish(name, 5.99, true);
             Menu menu = new Menu();
 
-            menu.AddDish(dish);
+            menu.AddDish();
 
             Dish foundDish = menu.GetDishByName(name);
             Assert.That(foundDish, Is.EqualTo(dish));
@@ -25,7 +25,7 @@ namespace Ucu.Poo.Restaurant.Tests
             Dish dish = new Dish(name, 5.99, true);
             Menu menu = new Menu();
 
-            menu.AddDish(dish);
+            menu.AddDish();
             menu.RemoveDish(dish);
 
             Dish foundDish = menu.GetDishByName(name);
@@ -38,7 +38,7 @@ namespace Ucu.Poo.Restaurant.Tests
             const string name = "Salad";
             Dish dish = new Dish(name, 5.99, true);
             Menu menu = new Menu();
-            menu.AddDish(dish);
+            menu.AddDish();
 
             Dish foundDish = menu.GetDishByName("Burger");
 
